@@ -42,6 +42,4 @@
 - реализовать полноценную валидацию и обработку ошибок
 - добавить Swagger документацию
 - проработать use cases, ER-диаграмму
-# service_training
-# service_training
-# service_training
+

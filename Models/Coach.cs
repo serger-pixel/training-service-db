@@ -1,0 +1,23 @@
+﻿using MongoDB.Bson.Serialization.Attributes;
+
+namespace training_service.Models
+{
+    public enum Education
+    {
+        HigherEducation,
+        SecondaryVocationalEducation
+    }
+
+    public class Coach
+    {
+        [BsonId]
+        [BsonRepresentation(MongoDB.Bson.BsonType.ObjectId)]
+        public String Id { get; set; }
+        public string Name { get; set; }
+        public string MiddleName {  get; set; }
+        public string SecondName { get; set; }
+        public Education MainEducation { get; set; }
+        public Education SubEducation { get; set; }
+        public List<TrainingType> Specializations { get; set; }
+    }
+}
